@@ -1,13 +1,13 @@
-"""Verify the public skill against the approved v1.3 archive."""
+"""Verify the public skill against the approved v1.3.2 archive."""
 from hashlib import sha256
 from pathlib import Path
 from zipfile import ZipFile
 
 root = Path(__file__).resolve().parents[1]
-archive = root / "kcct-share-v1.3.zip"
+archive = root / "kcct-share-v1.3.2.zip"
 digest = sha256(archive.read_bytes()).hexdigest()
-if digest != "8feaccade48064d353bba604f0c44bde4970b40f032c431e9802ec7bc78dae0d":
-    raise SystemExit("Unexpected v1.3 archive digest")
+if digest != "e70c4f60e1d028978d0676a43e55f8f7672d40feac43205c1f5f82cc8e988585":
+    raise SystemExit("Unexpected v1.3.2 archive digest")
 if (root / "SHA256SUMS.txt").read_text().split() != [digest, archive.name]:
     raise SystemExit("Checksum file differs")
 files = {p.relative_to(root).as_posix(): p for p in (root / "kcct-share").rglob("*") if p.is_file()}

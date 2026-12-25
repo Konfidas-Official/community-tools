@@ -20,7 +20,26 @@ jobs:
         with:
           subject-path: |
             kcct-share/SKILL.md
+            kcct-share/SKILL_HE.md
+            kcct-share/LICENSE
+            SHA256SUMS.txt
             kcct-share/scripts/render.py
             kcct-share/references/providers.json
             kcct-share/references/providers.md
-            kcct-share-v1.3.zip
+            kcct-share-v1.3.2.zip
+  publish:
+    if: github.ref == 'refs/tags/kcct-share-v1.3.2'
+    needs: provenance
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" --verify-tag kcct-share-v1.3.2.zip SHA256SUMS.txt \
+            --title 'משתפים בזהירות | kcct-share v1.3.2' \
+            --notes 'הורידו את kcct-share-v1.3.2.zip להתקנה ב־Claude. נוספו מדריך בעברית, שדות תצוגה ותגיות בשתי שפות ורישיון MIT בחבילה. מנגנון ניסוח ההודעות נשאר ללא שינוי. [מדריך התקנה](https://github.com/Konfidas-Official/community-tools/blob/main/INSTALL.md)'

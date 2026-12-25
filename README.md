@@ -4,9 +4,9 @@
 
 ## כלי סייבר לקהילה מבית קונפידס
 
-### משתפים בזהירות עם kcct-share v1.3
+### משתפים בזהירות עם kcct-share v1.3.2
 
-[חבילת התקנה](kcct-share-v1.3.zip) · [גרסאות](https://github.com/Konfidas-Official/community-tools/releases) · [מדריך התקנה](INSTALL.md) · [חמש דוגמאות לשימוש](EXAMPLES.md)
+[חבילת התקנה](kcct-share-v1.3.2.zip) · [גרסאות](https://github.com/Konfidas-Official/community-tools/releases) · [מדריך התקנה](INSTALL.md) · [חמש דוגמאות לשימוש](EXAMPLES.md)
 
 קיבלתם הודעה חשודה? הסקיל ל־Claude עוזר לנסח הנחיות אישיות ואזהרה נפרדת שאפשר להעתיק לוואטסאפ. רק מי שמנסח את ההודעה צריך להתקין את הסקיל.
 
@@ -22,7 +22,7 @@
 
 ## קובצי הסקיל
 
-[תיקיית הסקיל](kcct-share/) כוללת את [ההנחיות](kcct-share/SKILL.md), סקריפט Python וקובצי עזר. הקבצים זהים לתוכן חבילת ההתקנה של גרסה 1.3. להתקנה ב־Claude השתמשו ב־ZIP לפי [המדריך](INSTALL.md).
+[תיקיית הסקיל](kcct-share/) כוללת את [ההנחיות](kcct-share/SKILL.md), סקריפט Python וקובצי עזר. הקבצים זהים לתוכן חבילת ההתקנה של גרסה 1.3.2. להתקנה ב־Claude השתמשו ב־ZIP לפי [המדריך](INSTALL.md).
 
 ## משוב
 
