@@ -1,9 +1,22 @@
 ---
 name: kcct-share
 description: "Use for any Hebrew or English request to share or forward a suspicious message, warn family, friends or colleagues (also with no message), report supplier payment fraud, brief management or SOC, or get help after a click, password, code, payment or transfer. Examples: warn my family about bank scams; we paid a fake supplier, update management; mom gave her code. מתאים לבקשות כגון: תכין הודעה להעביר לקבוצה, תזהיר את המשפחה, שילמנו לספק מזויף, תכין עדכון להנהלה, אמא מסרה סיסמה או קוד, לחצתי על קישור, תעזרו לי לבדוק. Runs a script that prints private guidance and one WhatsApp-ready block. Never sends."
+license: MIT
+metadata:
+  author: Konfidas
+  version: "1.3.2"
+  display_name:
+    he: "משתפים בזהירות – קונפידס"
+    en: "Share Safely – Konfidas"
+  display_description:
+    he: "קיבלתם הודעה חשודה? הסקיל מציע צעדים ראשונים ומנסח אזהרה בעברית לוואטסאפ למשפחה, לצוות או להנהלה, בלי להעביר את הקישור החשוד. מתאים גם למי שכבר לחץ, מסר קוד או העביר כסף."
+    en: "Get practical first steps and a Hebrew WhatsApp warning for family, colleagues or management after a suspected scam, without forwarding the suspicious link."
+  tags:
+    he: ["אבטחת מידע", "פישינג", "התחזות", "הונאות", "וואטסאפ", "פרטיות", "קונפידס"]
+    en: ["cybersecurity", "phishing", "scams", "WhatsApp", "privacy", "Hebrew", "Konfidas"]
 ---
 
-# KCCT-006 · kcct-share v1.3 · משתפים בזהירות
+# KCCT-006 · kcct-share v1.3.2 · משתפים בזהירות
 
 1. Choose the options from the user's own words, with the table below.
 2. Run `scripts/render.py`, then run it again with `--check` and the same options.

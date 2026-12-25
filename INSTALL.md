@@ -6,7 +6,7 @@
 
 ## הורדה והתקנה
 
-1. הורידו את [חבילת ההתקנה kcct-share-v1.3.zip](kcct-share-v1.3.zip) באמצעות כפתור Download raw file בעמוד הקובץ. קובצי Source code בדף הגרסאות הם עותק של המאגר ואינם חבילת ההתקנה.
+1. הורידו את [חבילת ההתקנה kcct-share-v1.3.2.zip](kcct-share-v1.3.2.zip) באמצעות כפתור Download raw file בעמוד הקובץ. קובצי Source code בדף הגרסאות הם עותק של המאגר ואינם חבילת ההתקנה.
 2. השאירו את הקובץ דחוס. אם מותקנת גרסה קודמת, כבו אותה ושמרו עותק לגיבוי. אם Claude דורש להסיר את הגרסה הישנה בגלל התנגשות בשם, הסירו אותה לאחר הגיבוי.
 3. במחשב פתחו את הגדרות Claude. תחת Capabilities ודאו שהאפשרות להרצת קוד ויצירת קבצים פעילה.
 4. פתחו את [Plugins](https://claude.ai/plugins), בחרו Add ואז Upload plugin והעלו את ה־ZIP. בממשק שבו מופיע Customize בחרו Skills, לחצו על +, בחרו Create skill ואז Upload a skill.
@@ -31,13 +31,13 @@
 Windows PowerShell
 
 ```powershell
-Get-FileHash -Algorithm SHA256 .\kcct-share-v1.3.zip
+Get-FileHash -Algorithm SHA256 .\kcct-share-v1.3.2.zip
 ```
 
 macOS
 
 ```sh
-shasum -a 256 kcct-share-v1.3.zip
+shasum -a 256 kcct-share-v1.3.2.zip
 ```
 
 [דוגמאות לשימוש](EXAMPLES.md) · [חזרה לעמוד הראשי](README.md)
