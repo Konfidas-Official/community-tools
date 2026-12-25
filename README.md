@@ -6,7 +6,7 @@
 
 ### משתפים בזהירות עם kcct-share v1.3
 
-[הורדות וגרסאות](https://github.com/Konfidas-Official/community-tools/releases) · [מדריך התקנה](INSTALL.md) · [חמש דוגמאות לשימוש](EXAMPLES.md)
+[חבילת התקנה](kcct-share-v1.3.zip) · [גרסאות](https://github.com/Konfidas-Official/community-tools/releases) · [מדריך התקנה](INSTALL.md) · [חמש דוגמאות לשימוש](EXAMPLES.md)
 
 קיבלתם הודעה חשודה? הסקיל ל־Claude עוזר לנסח הנחיות אישיות ואזהרה נפרדת שאפשר להעתיק לוואטסאפ. רק מי שמנסח את ההודעה צריך להתקין את הסקיל.
 
